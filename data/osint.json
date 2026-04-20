@@ -1,0 +1,20 @@
+[
+  {
+    "id": 4,
+    "source": "OSINT",
+    "title": "Social Media Mention",
+    "description": "Open source chatter indicates crowd gathering in city center",
+    "latitude": 19.076,
+    "longitude": 72.8777,
+    "image": "images/img2.jpg"
+  },
+  {
+    "id": 5,
+    "source": "OSINT",
+    "title": "News Alert",
+    "description": "Local news portal reported increased patrol activity",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "image": "images/img1.jpg"
+  }
+]
